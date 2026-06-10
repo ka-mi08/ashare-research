@@ -1,0 +1,40 @@
+# === 凭证 / 密钥（绝不入库）===
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*
+*token*
+config.local.*
+ifind_account*
+wind_account*
+
+# === 数据（行情/缓存，体积大，不入库；锚定根目录，避免误伤 src/ashare/data 等）===
+/data/
+/cache/
+*.parquet
+*.duckdb
+*.sqlite
+*.sqlite3
+*.db
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# === OS / 编辑器 ===
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# 生成产物（含 iFinD 衍生数据，勿入库）
+outputs/

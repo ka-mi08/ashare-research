@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ashare-research"
+version = "0.0.1"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24", "akshare>=1.12", "pyarrow>=14", "certifi"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
